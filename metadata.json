@@ -1,0 +1,5 @@
+{
+  "name": "System Integrity Scanner",
+  "description": "An AI-powered diagnostic tool that helps users check for signs of security threats on their Windows PC by guiding them through manual system checks and analyzing the results.",
+  "requestFramePermissions": []
+}
